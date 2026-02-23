@@ -1,0 +1,5 @@
+{
+  "name": "Cow Sokoban",
+  "description": "A classic Sokoban puzzle game featuring a cute pixel-art cow pushing balls into their homes.",
+  "requestFramePermissions": []
+}
